@@ -456,7 +456,7 @@ class ReportHandler(SimpleHTTPRequestHandler):
 
 
 if __name__ == '__main__':
-    server = ThreadingHTTPServer(('127.0.0.1', PORT), ReportHandler)
+    server = ThreadingHTTPServer(('0.0.0.0', PORT), ReportHandler)
     print(f'Site disponible sur http://127.0.0.1:{PORT}/login.html', flush=True)
     print(f'Les rapports seront enregistrés dans : {REPORTS}', flush=True)
     print('Compte initial : admin / admin (changez le mot de passe après connexion).', flush=True)
